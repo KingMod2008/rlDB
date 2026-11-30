@@ -1,0 +1,11 @@
+{
+    "notes":  "Setup no longer stops at the first problem\n\nThis update makes setup finish what it can, and tells you exactly what it skipped.\n\n- Every preparation step now runs on its own. If one feature cannot be prepared, Setup details names that feature and setup continues with the rest instead of stopping at 20%.\n- Packages written by an older KingMod build are now recognised, restored to their verified original and rebuilt for this version automatically, so a leftover file from a previous release no longer blocks setup.\n- Optional movies that are already original or unsupported are reported as preserved, never as installed.\n- Credit spawner: add any amount to your local balance from the Credits tab and see it immediately.\n- Spawned credits are real spendable currency, not a display number. Item Shop purchases and Rocket Pass premium and tier purchases are paid from that balance and complete normally.\n- Items bought with spawned credits are recorded as owned, so the shop shows them as owned instead of purchasable again and they stay owned after a reconnect.\n- Rocket Pass purchases are stored as bought tiers and a bought premium flag, so resetting the editor does not remove what you paid for.\n- Restored crate and drop spawning, and restored opening them.\n\nCredits, shop purchases and Rocket Pass ownership are answered locally by KingMod, so they are visible in your own client and stay consistent across restarts. They are not added to the live PsyNet account.\n\nRestart KingMod and Rocket League after updating, and open KingMod first so setup can finish.",
+    "version":  "2026.11.30.0002",
+    "url":  "https://raw.githubusercontent.com/KingMod2008/rlDB/main/releases/KingMod-2026.11.30.0002.zip",
+    "sha256":  "15a124516946fb2572ea12ed630877a4169dc75685979c9e258108d6e9c81a1b",
+    "bytes":  64343954,
+    "exe_sha256":  "67e8b546a36680afff7f4d0afc70b4ab2cbcc9b43cf576341cb07e6206c3b3a1",
+    "setup_url":  "https://raw.githubusercontent.com/KingMod2008/rlDB/main/releases/KingMod-Setup-2026.11.30.0002.exe",
+    "setup_sha256":  "1c5756dd629c6a2f5493a6594c7098142acc1dc6b12c3995c8c965b254f42e25",
+    "setup_bytes":  77312
+}
